@@ -275,3 +275,60 @@ X: 12월, 상점가에 첫눈이 와요 ❄️ 내일부터 겨울 옷으로 갈
 #공감툰 #인스타툰 #12월 #병아리상점가 #픽셀아트 #도트 #도트그림 #병아리 #귀여운그림 #pixelart #pixelartist #pixelartwork #chick #cuteart #piyoshop
 
 X: 11월에 하려던 거, 체크 하나… 🐥 괜찮아요, 12월도 한 달이에요.
+
+## 12/1(화) 18:00 · 37_first_snow_street (릴스)
+밤새 눈이 왔어요 ❄️
+사장님들이 눈을 치우다가… 눈사람을 만들었대요.
+병아리 상점가, 겨울 영업 시작!
+#첫눈 #눈사람 #도트애니메이션 #병아리상점가 #픽셀아트 #도트 #도트그림 #병아리 #귀여운그림 #pixelart #pixelartist #pixelartwork #chick #cuteart #piyoshop
+
+X: 밤새 눈이 왔어요 ❄️ 사장님들이 눈 치우다 눈사람을 만들었대요.
+병아리 상점가, 겨울 영업 시작!
+
+## 12/2(수) 10:00 · 38_december_schedule
+🗓️ 12월 병아리 상점가 일정표
+12/15부터 올해 마감 영수증, 12/21부터 크리스마스 상점가, 12/29부터 새해 운세와 부적.
+이번 달도 하나씩 문 열어 둘게요.
+#12월 #연말 #병아리상점가 #픽셀아트 #도트 #도트그림 #병아리 #귀여운그림 #pixelart #pixelartist #pixelartwork #chick #cuteart #piyoshop
+
+X: 🗓️ 12월 병아리 상점가 일정
+12/15~ 올해 마감 영수증 · 12/21~ 크리스마스 상점가 · 12/29~ 새해 운세와 부적
+
+## 12/3(목) 10:00 · 39_winter_outfits
+사장님들의 겨울 코디 🧣
+털모자파와 귀마개파로 나뉘었대요. 오너는 역시 탑햇.
+#겨울코디 #캐릭터 #병아리상점가 #픽셀아트 #도트 #도트그림 #병아리 #귀여운그림 #pixelart #pixelartist #pixelartwork #chick #cuteart #piyoshop
+
+X: 사장님들의 겨울 코디 🧣 털모자파와 귀마개파, 오너는 역시 탑햇.
+
+## 12/4(금) 10:00 · 40_winter_diner_reel (릴스)
+눈 오는 밤, 생각식당 화덕 앞에서 🔥
+"올해 벌써 다 갔네"는 태우고, "그래도 많이 걸어왔다"는 장부에 남겨 뒀어요.
+프로필 링크 → 생각식당
+#생각정리 #생각식당 #병아리상점가 #픽셀아트 #도트 #도트그림 #병아리 #귀여운그림 #pixelart #pixelartist #pixelartwork #chick #cuteart #piyoshop
+
+X: 눈 오는 밤, 생각식당 화덕 앞에서 🔥 아쉬운 건 태우고, 잘한 건 장부에.
+piyo-shop.github.io/thinking-diner/
+
+## 12/5(토) 18:00 · 41_christmas_stickers
+🎄 크리스마스 다꾸 스티커 나눔
+산타 모자 쓴 사장님들과 겨울 소품까지, 투명 배경 PNG로 준비했어요.
+프로필 링크 → 스티커 나눔에서 받아 가세요.
+#크리스마스 #다꾸스티커 #병아리상점가 #픽셀아트 #도트 #도트그림 #병아리 #귀여운그림 #pixelart #pixelartist #pixelartwork #chick #cuteart #piyoshop
+
+X: 🎄 크리스마스 다꾸 스티커 나눔, 산타 모자 쓴 사장님들도 있어요.
+piyo-shop.github.io/chick-stickers/
+
+## 12/6(일) 18:00 · 42_tree_teaser
+상점가 입구에 커다란 상자가 도착했어요 📦
+틈으로 뭔가 초록색이 삐죽… 다음 주, 상점가에 트리가 들어와요.
+#크리스마스트리 #병아리상점가 #픽셀아트 #도트 #도트그림 #병아리 #귀여운그림 #pixelart #pixelartist #pixelartwork #chick #cuteart #piyoshop
+
+X: 상점가 입구에 커다란 상자 도착 📦 다음 주, 트리가 들어와요.
+
+## 12/7(월) 18:00 · 43_monday_toon
+1월에 쓴 목표, 몇 개 남았어요? 🐥
+올해도 잘 버틴 것, 그것도 하나예요.
+#공감툰 #인스타툰 #연말 #병아리상점가 #픽셀아트 #도트 #도트그림 #병아리 #귀여운그림 #pixelart #pixelartist #pixelartwork #chick #cuteart #piyoshop
+
+X: 1월에 쓴 목표 10개, 체크 2개… 🐥 올해도 잘 버틴 것, 그것도 하나예요.
